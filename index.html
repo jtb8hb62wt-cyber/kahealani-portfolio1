@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kahealani Sharma | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --cream:#FFFDF8;
+  --blush:#F8E7EA;
+  --sage:#DDE8D5;
+  --ocean:#DDEAF2;
+  --lavender:#E8DFF5;
+  --text:#4A4A4A;
+  --white:#ffffff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:var(--cream);
+  color:var(--text);
+  line-height:1.7;
+}
+
+header{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(10px);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 8%;
+  z-index:1000;
+  box-shadow:0 2px 15px rgba(0,0,0,.05);
+}
+
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:1.4rem;
+  font-weight:700;
+}
+
+nav ul{
+  display:flex;
+  gap:25px;
+  list-style:none;
+}
+
+nav a{
+  text-decoration:none;
+  color:var(--text);
+  font-weight:500;
+}
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:120px 8% 80px;
+  background:
+  radial-gradient(circle at top left,var(--blush),transparent 35%),
+  radial-gradient(circle at bottom right,var(--ocean),transparent 35%),
+  linear-gradient(to bottom,var(--cream),#ffffff);
+}
+
+.hero-content{
+  max-width:800px;
+}
+
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:4rem;
+  margin-bottom:15px;
+}
+
+.hero h2{
+  font-size:1.2rem;
+  font-weight:400;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:1.05rem;
+  max-width:700px;
+  margin:auto;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:30px;
+  padding:14px 28px;
+  background:var(--lavender);
+  color:var(--text);
+  text-decoration:none;
+  border-radius:40px;
+  font-weight:600;
+  transition:.3s;
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+}
+
+section{
+  padding:100px 8%;
+}
+
+.section-title{
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  font-size:2.5rem;
+  margin-bottom:30px;
+}
+
+.about{
+  max-width:850px;
+  margin:auto;
+  text-align:center;
+}
+
+.portfolio-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+  margin-top:40px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:25px;
+  box-shadow:0 10px 30px rgba(0,0,0,.05);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.card h3{
+  margin-bottom:10px;
+  font-family:'Playfair Display',serif;
+}
+
+.card a{
+  display:inline-block;
+  margin-top:15px;
+  text-decoration:none;
+  background:var(--sage);
+  color:var(--text);
+  padding:10px 18px;
+  border-radius:25px;
+  font-weight:500;
+}
+
+.photography{
+  text-align:center;
+  background:linear-gradient(to bottom,var(--ocean),var(--cream));
+}
+
+.contact{
+  text-align:center;
+}
+
+footer{
+  background:white;
+  text-align:center;
+  padding:30px;
+  margin-top:40px;
+}
+
+footer a{
+  text-decoration:none;
+  color:var(--text);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.8rem;
+}
+
+nav ul{
+gap:15px;
+font-size:.9rem;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Kahealani Sharma</div>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>Aloha, I'm Kahealani 🌺</h1>
+
+<h2>Communicator • Storyteller • Photographer</h2>
+
+<p>
+Welcome to my portfolio. I am a senior at Brigham Young University–Hawaii studying Communications with a minor in Intercultural Peacebuilding. Through strategic communication, academic research, and visual storytelling, I strive to create meaningful messages that connect people and inspire positive change.
+</p>
+
+<a href="#portfolio" class="btn">View My Work</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="about">
+
+<p>
+Aloha! My name is Kahealani Sharma, and I am a Communications major with a minor in Intercultural Peacebuilding at Brigham Young University–Hawaii.
+</p>
+
+<br>
+
+<p>
+My passion for communication comes from a desire to understand people, bridge differences, and tell stories that matter. Throughout my studies, I have developed skills in strategic communication, media writing, campaign planning, research, and creative storytelling.
+</p>
+
+<br>
+
+<p>
+Beyond academics, photography has become one of my favorite ways to connect with the world around me. Whether through strategic campaigns, written communication, or visual media, I enjoy creating work that informs, inspires, and fosters meaningful connection.
+</p>
+
+</div>
+
+</section>
+
+<section id="portfolio">
+
+<h2 class="section-title">Portfolio</h2>
+
+<div class="portfolio-grid">
+
+<div class="card">
+<h3>Print Advertisement</h3>
+<p>Strategic communication campaign designed through visual storytelling.</p>
+<a href="https://drive.google.com/drive/folders/1tvnM_lF4G3DGkYuKI721H9ezU1tDEQvv" target="_blank">View Project</a>
+</div>
+
+<div class="card">
+<h3>Video Advertisement</h3>
+<p>Multimedia storytelling and persuasive communication campaign.</p>
+<a href="https://drive.google.com/file/d/1MpV6gTJaB495Ru7WoPRfy87tPLwLYtJ6/view" target="_blank">Watch Video</a>
+</div>
+
+<div class="card">
+<h3>Press Release</h3>
+<p>Professional media writing and public relations communication.</p>
+<a href="https://docs.google.com/document/d/1-rB09dFEtkDyMmG16CDObJ0LjvPFb1-oEBpf5GkNv2s/edit?usp=sharing" target="_blank">Read Press Release</a>
+</div>
+
+<div class="card">
+<h3>Strategic Communication Proposal</h3>
+<p>Campaign planning, audience analysis, and strategic messaging.</p>
+<a href="https://docs.google.com/document/d/1ytE52Smf5MQgQgR2MlbTcMjQ_ZHJ9etyw5PHOWLR4eM/edit?usp=sharing" target="_blank">View Proposal</a>
+</div>
+
+<div class="card">
+<h3>More Than Mere Entertainment</h3>
+<p>Academic analysis exploring media, culture, and entertainment.</p>
+<a href="https://docs.google.com/document/d/1apTbPb_hxnphpDRINSxoB3fbxXZXcO7sP82EP7hgKM0/edit?usp=sharing" target="_blank">Read Paper</a>
+</div>
+
+<div class="card">
+<h3>Voidance of Voices</h3>
+<p>A critical exploration of representation and communication.</p>
+<a href="https://docs.google.com/document/d/1s4pv0cQSmQ-FAIGkEIntiGKeQDaNyOqz_ghp5TckfcQ/edit?usp=sharing" target="_blank">Read Paper</a>
+</div>
+
+</div>
+
+</section>
+
+<section class="photography">
+
+<h2 class="section-title">Photography</h2>
+
+<p>
+Photography is another form of storytelling that allows me to capture meaningful moments, perspectives, and experiences through visual media.
+</p>
+
+<br>
+
+<a class="btn" href="https://www.instagram.com/studio.kahealani" target="_blank">
+Visit @studio.kahealani
+</a>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2 class="section-title">Let's Connect</h2>
+
+<p>
+Thank you for visiting my portfolio.
+</p>
+
+<br>
+
+<p>
+Photography Portfolio:
+<strong>@studio.kahealani</strong>
+</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Kahealani Sharma</p>
+
+<p>
+Brigham Young University–Hawaii
+</p>
+
+<p>
+<a href="https://www.instagram.com/studio.kahealani" target="_blank">
+Instagram Portfolio
+</a>
+</p>
+
+</footer>
+
+</body>
+</html>
